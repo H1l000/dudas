@@ -102,7 +102,7 @@ public class Principal {
                 } else if (lectura[7].equalsIgnoreCase("P")) {
                     estado = Estado.Practicas;
                 } else {
-                    throw new IOException("Error leyendo el estado del auxiliar");
+                    throw new IOException("ERROR RARO");
                 }
                 Departamento departamento = null;
                 if (lectura[8].equalsIgnoreCase("Sociales")) {
